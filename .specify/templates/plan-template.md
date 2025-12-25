@@ -31,7 +31,27 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+**Code Quality Gates**:
+- [ ] Code style guidelines established for language/framework
+- [ ] Peer review process defined with acceptance criteria
+- [ ] Documentation standards specified for public APIs
+
+**Testing Standards Gates**:
+- [ ] Unit test framework selected and configured
+- [ ] Integration test approach defined for cross-component interactions
+- [ ] Test coverage targets established (minimum 90% for critical paths)
+- [ ] Contract testing strategy for external interfaces
+
+**UX Consistency Gates**:
+- [ ] User interface guidelines defined (if applicable)
+- [ ] Accessibility requirements specified (WCAG 2.1 AA compliance)
+- [ ] Error handling and user feedback patterns established
+
+**Performance Requirements Gates**:
+- [ ] Performance budgets defined (response time <200ms for APIs)
+- [ ] Resource utilization limits specified
+- [ ] Performance testing framework identified
+- [ ] Benchmarking approach established
 
 ## Project Structure
 

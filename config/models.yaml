@@ -1,0 +1,51 @@
+# Model Configuration for Image Library Management and Retrieval
+# Defines available computer vision models and their parameters
+
+models:
+  vit:
+    name: "vit_b_16"
+    display_name: "Vision Transformer (ViT-B/16)"
+    description: "Vision Transformer with patch size 16x16"
+    embedding_dim: 768
+    input_size: [224, 224]
+    weights_path: "models/vit_b_16.pth"
+    pretrained_weights: "IMAGENET1K_V1"
+
+  resnet:
+    name: "resnet50"
+    display_name: "ResNet-50"
+    description: "Residual Neural Network with 50 layers"
+    embedding_dim: 2048
+    input_size: [224, 224]
+    weights_path: "models/resnet50.pth"
+    pretrained_weights: "IMAGENET1K_V1"
+
+  osnet:
+    name: "osnet_x1_0"
+    display_name: "OSNet (Re-ID Optimized)"
+    description: "Omni-Scale Network for Person Re-identification"
+    embedding_dim: 512
+    input_size: [256, 128]  # Common for Re-ID
+    weights_path: "models/osnet_x1_0.pth"
+    pretrained_weights: "market1501"
+
+# Similarity search configuration
+similarity:
+  default_threshold: 0.7
+  max_results: 20
+  batch_size: 100
+
+# Performance tuning
+performance:
+  embedding_cache_size: 1000
+  search_timeout_seconds: 30
+  max_concurrent_searches: 5
+
+# Image processing
+image_processing:
+  thumbnail_size: [200, 200]
+  quality: 85
+  normalize: true
+  preprocessing:
+    mean: [0.485, 0.456, 0.406]  # ImageNet mean
+    std: [0.229, 0.224, 0.225]   # ImageNet std
